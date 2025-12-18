@@ -84,17 +84,17 @@ The React chat widget (`rag_chatbot/frontend/BookChatbot.jsx`) is designed to be
 
 1.  **Create Docusaurus Component Wrapper:**
     *   In your Docusaurus project, create a new React component file, for example, `website/src/components/BookChatbotEmbed.js`.
-    *   This wrapper component will import `BookChatbot.jsx` and render it. You might need to configure Docusaurus to correctly transpile JSX from outside its `src` directory, or copy `BookChatbot.jsx` into the Docusaurus `src/components` folder directly.
+    *   This wrapper component will import `BookChatbot.jsx` from the same `website/src/components/` directory.
 
     ```jsx
     // website/src/components/BookChatbotEmbed.js
     import React from 'react';
-    // Adjust the path based on where BookChatbot.jsx is relative to this file
-    import BookChatbot from '../../../../rag_chatbot/frontend/BookChatbot'; 
+    import BookChatbot from './BookChatbot'; // BookChatbot.jsx is now in the same directory
 
     function BookChatbotEmbed() {
       return (
         <div style={{ maxWidth: '450px', margin: 'auto', padding: '20px' }}>
+          <h2 style={{ textAlign: 'center', marginBottom: '20px' }}>Ask Our Textbook</h2>
           <BookChatbot />
         </div>
       );

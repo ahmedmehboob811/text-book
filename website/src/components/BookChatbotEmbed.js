@@ -1,7 +1,7 @@
 import React from 'react';
 // Adjust the path based on where BookChatbot.jsx is relative to this file
 // From website/src/components/ to rag_chatbot/frontend/
-import BookChatbot from '../../../rag_chatbot/frontend/BookChatbot'; 
+import BookChatbot from './BookChatbot'; 
 
 function BookChatbotEmbed() {
   return (
