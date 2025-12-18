@@ -53,7 +53,7 @@ The system returns a JSON payload containing the generated answer:
 
 ### Frontend (React Chat Widget, e.g., `BookChatbot.jsx`)
 
-*   **User Interface:** Provides an interactive form for users to input their `question`, specify `chapter`, select `user_background`, and toggle `translate_to_urdu`.
+*   **User Interface:** Provides an interactive form for users to input their `question`, specify `chapter`, select `user_background`, and toggle `translate_to_urdu`. Styling is managed via `BookChatbot.module.css` (CSS Modules).
 *   **State Management:** Manages the UI state, including input values, loading indicators, error messages, and the displayed answer.
 *   **API Interaction:** Sends user queries to the backend `/query` endpoint via asynchronous HTTP requests.
 *   **Response Display:** Renders the `answer` received from the backend to the user.
